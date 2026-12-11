@@ -17,9 +17,9 @@
         "ergebnis/composer-normalize": "^2.59.0",
         "lendable/composer-license-checker": "^1.4.1",
         "php-cs-fixer/shim": "^3.95.33",
-        "phpstan/phpstan": "^2.3.7",
+        "phpstan/phpstan": "^2.4.0",
         "phpstan/phpstan-deprecation-rules": "^2.0.7",
-        "phpstan/phpstan-phpunit": "^2.1.7",
+        "phpstan/phpstan-phpunit": "^2.1.11",
         "phpstan/phpstan-strict-rules": "^2.1.3",
         "rector/rector": "^2.9.2"
     },
