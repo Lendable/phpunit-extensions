@@ -1,0 +1,21 @@
+composer.json
+  s_e527ee9abe3bbd::t_1f4818ea671dca 24
+composer.lock
+  s_e527ee9abe3bbd::t_5aa6092b01d843 7,3005,3009,3013-3014,3019,3024,3051,3059-3060
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "33ea2ab72a4e8fa0d32db447bc8c1c59174382ab",
+  "prompts": {},
+  "sessions": {
+    "s_e527ee9abe3bbd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37a45c12-2eb1-4ff7-bfe5-06b8fd04cb63",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <marcin.michalski@lendable.co.uk>"
+    }
+  }
+}
