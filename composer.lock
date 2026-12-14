@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b49d396df412cce5c7fad293b9cf24cd",
+    "content-hash": "7ef474cf15e629d0a179301a9501c8dd",
     "packages": [
         {
             "name": "myclabs/deep-copy",
@@ -2594,16 +2594,16 @@
         },
         {
             "name": "lendable/composer-license-checker",
-            "version": "1.4.1",
+            "version": "1.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Lendable/composer-license-checker.git",
-                "reference": "7436e0724e8b29e04add4e78cea54b45a3ebfc86"
+                "reference": "d512633b61289f851da71655d3901ae8a5fe9857"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Lendable/composer-license-checker/zipball/7436e0724e8b29e04add4e78cea54b45a3ebfc86",
-                "reference": "7436e0724e8b29e04add4e78cea54b45a3ebfc86",
+                "url": "https://api.github.com/repos/Lendable/composer-license-checker/zipball/d512633b61289f851da71655d3901ae8a5fe9857",
+                "reference": "d512633b61289f851da71655d3901ae8a5fe9857",
                 "shasum": ""
             },
             "require": {
@@ -2646,10 +2646,10 @@
             "description": "Composer license checker",
             "support": {
                 "issues": "https://github.com/Lendable/composer-license-checker/issues",
-                "source": "https://github.com/Lendable/composer-license-checker/tree/1.4.1"
+                "source": "https://github.com/Lendable/composer-license-checker/tree/1.4.2"
             },
-            "time": "2026-09-03T10:02:06+00:00",
-            "published-time": "2026-09-03T10:04:37+00:00"
+            "time": "2026-12-07T08:39:21+00:00",
+            "published-time": "2026-12-07T08:40:49+00:00"
         },
         {
             "name": "marc-mabe/php-enum",
